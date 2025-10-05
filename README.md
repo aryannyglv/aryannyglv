@@ -11,7 +11,7 @@ O café é meu companheiro inseparável nas horas de estudo, e meus hobbies são
 Acredito que aprender é um processo constante, e é isso que torna essa jornada tão incrível ✨</p>
 
 <p align="center">
-  <a href="www.linkedin.com/in/aryanny-galvão" target="_blank">
+  <a href="https://www.linkedin.com/in/aryanny-galv%C3%A3o/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://www.instagram.com/anny_aryannyy/" target="_blank">
